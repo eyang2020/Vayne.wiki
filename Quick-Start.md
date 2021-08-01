@@ -1,0 +1,1 @@
+Hello! Thank you for inviting Vayne to your server!
